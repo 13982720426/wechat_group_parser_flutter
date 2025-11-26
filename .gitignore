@@ -1,0 +1,63 @@
+# Miscellaneous
+*.log
+*.log.*
+*.swp
+*.swo
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# Flutter build outputs
+flutter_*.png
+flutter_*.jpg
+flutter_*.jpeg
+flutter_*.svg
+
+# Dart tooling
+.pub/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Windows build artifacts
+/windows/flutter/ephemeral/
+/windows/runner/build/
+/windows/runner/x64/
+
+# macOS build artifacts
+/macos/Flutter/ephemeral/
+/macos/build/
+/macos/Pods/
+
+# 仅支持Windows和macOS平台
